@@ -1,0 +1,14 @@
+{
+  "hero_title": {
+    "text": "Travel ONE\n"
+  },
+  "hero_desc": "Discover the most beautiful places in the world with Trovana. We curate the best experiences for your perfect getaway.",
+  "navbar_home": "Inicio",
+  "navbar_destinations": "Destinos",
+  "navbar_book": "Reserva",
+  "navbar_reviews": "Opiniones",
+  "navbar_login": "Ingreso",
+  "destination_3_image": {
+    "src": ""
+  }
+}
