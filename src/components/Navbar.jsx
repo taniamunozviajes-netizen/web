@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Flower2, MapPin, Package, Mail, Menu, X } from 'lucide-react';
+import { Flower2, MapPin, Package, Mail, Menu, X, ArrowRight, User } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Editable from './Editable';
 
@@ -35,117 +35,109 @@ const Navbar = () => {
         document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
     };
 
+    const navItems = [
+        { id: 'hero', label: 'Inicio', icon: null },
+        { id: 'destinations', label: 'Destinos', icon: <MapPin className="w-4 h-4" /> },
+        { id: 'paquetes', label: 'Paquetes', icon: <Package className="w-4 h-4" /> },
+        { id: 'contacto', label: 'Contacto', icon: <Mail className="w-4 h-4" /> },
+    ];
+
     return (
         <nav
-            className={`fixed left-0 right-0 z-50 flex justify-center px-4 transition-all duration-500 ease-out ${
-                scrolled ? 'top-0 pt-2 pb-2' : 'top-8'
-            }`}
+            className={`fixed left-0 right-0 z-50 flex justify-between items-center px-8 md:px-16 transition-all duration-700 ease-out font-apple ${scrolled ? 'top-4' : 'top-6'
+                }`}
         >
+            {/* Logo Section */}
             <div
-                className={`
-                    w-full max-w-5xl flex items-center justify-between
-                    transition-all duration-500 ease-out
-                    rounded-full px-2 py-2
-                    ${scrolled
-                        ? 'nav-liquid-glass shadow-lg border border-white/20'
-                        : 'glass shadow-md hover:shadow-lg hover:-translate-y-0.5 btn-3d'
-                    }
-                `}
+                className="flex items-center gap-2 cursor-pointer"
+                onClick={() => scrollTo('hero')}
             >
-                <div className="flex items-center gap-2 pl-4 pr-8 cursor-pointer" onClick={() => scrollTo('hero')}>
-                    <Flower2 className="w-6 h-6 text-gray-800" strokeWidth={1.5} />
-                    <Editable as="span" contentKey="navbar_logo" defaultText="Trovana" className="text-lg font-semibold tracking-tight text-gray-900" />
-                </div>
-
-                <div className="hidden md:flex items-center gap-1 rounded-full px-1 py-1 bg-white/30 backdrop-blur-md border border-white/20">
-                    <button
-                        type="button"
-                        onClick={() => scrollTo('hero')}
-                        className={`px-5 py-2.5 text-sm font-medium rounded-full transition-all duration-300 ease-out btn-3d ${activeSection === 'hero' ? 'text-gray-900 bg-white/95 shadow-md border border-white/50' : 'text-gray-600 hover:text-gray-900 bg-transparent hover:bg-white/50'} active:scale-[0.98]`}
-                    >
-                        <Editable as="span" contentKey="navbar_home" defaultText="Inicio" />
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => scrollTo('destinations')}
-                        className={`px-5 py-2.5 text-sm font-medium rounded-full transition-all duration-300 ease-out flex items-center gap-2 btn-3d ${activeSection === 'destinations' ? 'text-gray-900 bg-white/95 shadow-md border border-white/50' : 'text-gray-600 hover:text-gray-900 bg-transparent hover:bg-white/50'} active:scale-[0.98]`}
-                    >
-                        <MapPin className="w-4 h-4" strokeWidth={1.5} />
-                        <Editable as="span" contentKey="navbar_destinations" defaultText="Destinos" />
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => scrollTo('paquetes')}
-                        className={`px-5 py-2.5 text-sm font-medium rounded-full transition-all duration-300 ease-out flex items-center gap-2 btn-3d ${activeSection === 'paquetes' ? 'text-gray-900 bg-white/95 shadow-md border border-white/50' : 'text-gray-600 hover:text-gray-900 bg-transparent hover:bg-white/50'} active:scale-[0.98]`}
-                    >
-                        <Package className="w-4 h-4" strokeWidth={1.5} />
-                        <Editable as="span" contentKey="navbar_packages" defaultText="Paquetes" />
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => scrollTo('contacto')}
-                        className={`px-5 py-2.5 text-sm font-medium rounded-full transition-all duration-300 ease-out flex items-center gap-2 btn-3d ${activeSection === 'contacto' ? 'text-gray-900 bg-white/95 shadow-md border border-white/50' : 'text-gray-600 hover:text-gray-900 bg-transparent hover:bg-white/50'} active:scale-[0.98]`}
-                    >
-                        <Mail className="w-4 h-4" strokeWidth={1.5} />
-                        <Editable as="span" contentKey="navbar_contact" defaultText="Contacto" />
-                    </button>
-                </div>
-
-                <div className="flex items-center gap-3 pr-2">
-                    <button
-                        type="button"
-                        onClick={() => scrollTo('contacto')}
-                        className="hidden md:block px-6 py-2.5 text-sm font-medium text-gray-600 hover:text-gray-900 rounded-full btn-glass active:scale-[0.98]"
-                    >
-                        <Editable as="span" contentKey="navbar_login" defaultText="Iniciar sesión" />
-                    </button>
-                    <button
-                        className="md:hidden p-2 text-gray-800 hover:bg-black/5 rounded-full transition-colors active:scale-95"
-                        onClick={() => setIsOpen(true)}
-                        aria-label="Abrir menú"
-                    >
-                        <Menu className="w-6 h-6" />
-                    </button>
-                </div>
+                <Flower2 className="w-6 h-6 text-white" strokeWidth={2} />
+                <Editable
+                    as="span"
+                    contentKey="navbar_logo"
+                    defaultText="Travel One"
+                    className="text-xl font-semibold tracking-wide text-white"
+                />
             </div>
 
+            {/* Desktop Links - Dark Glass Pill */}
+            <div className="hidden md:flex items-center gap-2 rounded-full px-2 py-2 bg-black/20 backdrop-blur-md border border-white/10">
+                {navItems.map((item) => (
+                    <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => scrollTo(item.id)}
+                        className={`relative px-5 py-2 text-sm font-medium rounded-full transition-colors duration-300 flex items-center gap-2 z-10 
+                            ${activeSection === item.id ? 'bg-white text-gray-900 shadow-sm' : 'text-white/90 hover:text-white hover:bg-white/10'}
+                        `}
+                    >
+                        {item.icon && <span className={activeSection === item.id ? "text-gray-900" : "text-white/70"}>{item.icon}</span>}
+                        <Editable as="span" contentKey={`navbar_${item.id}`} defaultText={item.label} />
+                    </button>
+                ))}
+            </div>
+
+            {/* Action Buttons */}
+            <div className="flex items-center">
+                <button
+                    type="button"
+                    onClick={() => scrollTo('contacto')}
+                    className="hidden md:flex items-center gap-2 px-6 py-2.5 text-sm font-medium text-gray-900 bg-white hover:bg-gray-50 rounded-full transition-all duration-300 shadow-lg"
+                >
+                    <Editable as="span" contentKey="navbar_login" defaultText="Iniciar sesión" />
+                    <User className="w-4 h-4" strokeWidth={2} />
+                </button>
+                <button
+                    className="md:hidden p-2 text-white bg-black/20 backdrop-blur-md border border-white/10 rounded-full transition-colors active:scale-95"
+                    onClick={() => setIsOpen(true)}
+                    aria-label="Abrir menú"
+                >
+                    <Menu className="w-6 h-6" />
+                </button>
+            </div>
+
+            {/* Mobile Menu */}
             <AnimatePresence>
                 {isOpen && (
                     <motion.div
-                        initial={{ opacity: 0, scale: 0.95, y: -10 }}
-                        animate={{ opacity: 1, scale: 1, y: 0 }}
-                        exit={{ opacity: 0, scale: 0.95, y: -10 }}
-                        transition={{ duration: 0.2 }}
-                        className="absolute top-14 left-4 right-4 bg-white/95 backdrop-blur-xl rounded-3xl shadow-2xl overflow-hidden md:hidden border border-gray-200 z-50 origin-top nav-liquid-glass"
+                        initial={{ opacity: 0, y: -20 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        exit={{ opacity: 0, y: -20 }}
+                        transition={{ duration: 0.3 }}
+                        className="absolute top-0 left-0 right-0 bg-black/90 backdrop-blur-xl p-6 min-h-[50vh] z-50 rounded-b-3xl"
                     >
-                        <div className="p-4 flex justify-between items-center border-b border-gray-100">
+                        <div className="flex justify-between items-center mb-8">
                             <div className="flex items-center gap-2">
-                                <Flower2 className="w-6 h-6 text-gray-900" strokeWidth={1.5} />
-                                <Editable as="span" contentKey="navbar_logo" defaultText="Trovana" className="text-lg font-semibold tracking-tight text-gray-900" />
+                                <Flower2 className="w-6 h-6 text-white" />
+                                <span className="text-xl font-bold text-white">Travel One</span>
                             </div>
-                            <button onClick={() => setIsOpen(false)} className="p-2 text-gray-500 hover:bg-gray-100 rounded-full transition-colors active:scale-95" aria-label="Cerrar menú">
+                            <button
+                                onClick={() => setIsOpen(false)}
+                                className="p-2 text-white/70 hover:text-white bg-white/10 rounded-full"
+                            >
                                 <X className="w-6 h-6" />
                             </button>
                         </div>
-                        <div className="p-4 flex flex-col gap-2">
-                            <button onClick={() => scrollTo('hero')} className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-colors flex items-center gap-3 ${activeSection === 'hero' ? 'bg-gray-100 text-gray-900' : 'text-gray-600'} active:bg-gray-50 active:scale-[0.99]`}>
-                                <Editable as="span" contentKey="navbar_home" defaultText="Inicio" />
-                            </button>
-                            <button onClick={() => scrollTo('destinations')} className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-colors flex items-center gap-3 ${activeSection === 'destinations' ? 'bg-gray-100 text-gray-900' : 'text-gray-600'} active:bg-gray-50 active:scale-[0.99]`}>
-                                <MapPin className="w-5 h-5" />
-                                <Editable as="span" contentKey="navbar_destinations" defaultText="Destinos" />
-                            </button>
-                            <button onClick={() => scrollTo('paquetes')} className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-colors flex items-center gap-3 ${activeSection === 'paquetes' ? 'bg-gray-100 text-gray-900' : 'text-gray-600'} active:bg-gray-50 active:scale-[0.99]`}>
-                                <Package className="w-5 h-5" />
-                                <Editable as="span" contentKey="navbar_packages" defaultText="Paquetes" />
-                            </button>
-                            <button onClick={() => scrollTo('contacto')} className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-colors flex items-center gap-3 ${activeSection === 'contacto' ? 'bg-gray-100 text-gray-900' : 'text-gray-600'} active:bg-gray-50 active:scale-[0.99]`}>
-                                <Mail className="w-5 h-5" />
-                                <Editable as="span" contentKey="navbar_contact" defaultText="Contacto" />
-                            </button>
-                            <hr className="my-3 border-gray-100" />
-                            <button type="button" onClick={() => scrollTo('contacto')} className="w-full bg-black text-white rounded-xl py-3.5 text-base font-semibold shadow-md mb-2 active:scale-[0.98] transition-transform">
+                        <div className="flex flex-col gap-4">
+                            {navItems.map(item => (
+                                <button
+                                    key={item.id}
+                                    onClick={() => scrollTo(item.id)}
+                                    className={`w-full text-left px-5 py-4 rounded-2xl text-lg font-medium transition-all duration-300 flex items-center gap-4
+                                        ${activeSection === item.id ? 'bg-white text-black' : 'text-white hover:bg-white/10'}
+                                    `}
+                                >
+                                    {item.icon}
+                                    <Editable as="span" contentKey={`navbar_${item.id}`} defaultText={item.label} />
+                                </button>
+                            ))}
+                            <button
+                                onClick={() => scrollTo('contacto')}
+                                className="w-full bg-white text-black rounded-2xl py-4 mt-4 text-lg font-semibold flex justify-center items-center gap-2"
+                            >
                                 <Editable as="span" contentKey="navbar_login" defaultText="Iniciar sesión" />
+                                <User className="w-5 h-5" />
                             </button>
                         </div>
                     </motion.div>

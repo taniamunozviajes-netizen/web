@@ -1,10 +1,14 @@
-<html lang="en"><head>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trovana - Your Next Adventure</title>
+    <title>Travel One - Your Next Adventure</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@1,400;1,600&amp;display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@1,400;1,600&amp;display=swap"
+        rel="stylesheet">
 
     <style>
         body {
@@ -40,8 +44,15 @@
         }
 
         @keyframes float-3d {
-            0%, 100% { transform: translateY(0) rotateX(0) rotateY(0); }
-            50% { transform: translateY(-15px) rotateX(3deg) rotateY(-3deg); }
+
+            0%,
+            100% {
+                transform: translateY(0) rotateX(0) rotateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px) rotateX(3deg) rotateY(-3deg);
+            }
         }
 
         .animate-float {
@@ -157,8 +168,15 @@
         }
 
         @keyframes slideInUp {
-            from { transform: translateY(50px); opacity: 0; }
-            to { transform: translateY(0); opacity: 1; }
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
         }
 
         .animate-slide-up {
@@ -178,33 +196,39 @@
         }
     </style>
 </head>
+
 <body class="text-gray-900 antialiased selection:bg-gray-200 selection:text-black">
 
     <!-- Navigation -->
     <nav class="fixed top-8 left-0 right-0 z-50 flex justify-center px-4">
-        <div class="glass shadow-md rounded-full px-2 py-2 flex items-center justify-between w-full max-w-5xl transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 btn-3d">
+        <div
+            class="glass shadow-md rounded-full px-2 py-2 flex items-center justify-between w-full max-w-5xl transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5 btn-3d">
             <!-- Logo -->
             <div class="flex items-center gap-2 pl-4 pr-8 cursor-pointer">
                 <i data-lucide="flower-2" class="w-6 h-6 text-gray-800" stroke-width="1.5"></i>
                 <span class="text-lg font-semibold tracking-tight text-gray-900">
-                    Trovana
+                    Travel One
                 </span>
             </div>
 
             <!-- Links -->
             <div class="hidden md:flex items-center gap-1 bg-black/5 rounded-full px-1 py-1">
-                <a href="#hero-area" class="px-5 py-2.5 text-sm font-medium text-gray-900 bg-white shadow-sm rounded-full transition-all btn-3d">
+                <a href="#hero-area"
+                    class="px-5 py-2.5 text-sm font-medium text-gray-900 bg-white shadow-sm rounded-full transition-all btn-3d">
                     Inicio
                 </a>
-                <a href="#destinations-grid" class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
+                <a href="#destinations-grid"
+                    class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
                     <i data-lucide="map-pin" class="w-4 h-4" stroke-width="1.5"></i>
                     Destinos
                 </a>
-                <a href="#hero-area" class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
+                <a href="#hero-area"
+                    class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
                     <i data-lucide="plane" class="w-4 h-4" stroke-width="1.5"></i>
                     Reservar Vuelo
                 </a>
-                <a href="#social-proof" class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
+                <a href="#social-proof"
+                    class="px-5 py-2.5 text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors flex items-center gap-2">
                     <i data-lucide="star" class="w-4 h-4" stroke-width="1.5"></i>
                     Reseñas
                 </a>
@@ -212,7 +236,8 @@
 
             <!-- Actions -->
             <div class="flex items-center gap-3 pr-2">
-                <button class="px-6 py-2.5 text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors rounded-full border border-gray-200 hover:bg-gray-50 btn-3d">
+                <button
+                    class="px-6 py-2.5 text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors rounded-full border border-gray-200 hover:bg-gray-50 btn-3d">
                     Iniciar Sesión
                 </button>
             </div>
@@ -220,26 +245,35 @@
     </nav>
 
     <!-- Hero Section -->
-    <header class="min-h-screen flex flex-col overflow-hidden parallax-wrapper w-full z-10 pt-32 pb-20 relative items-center justify-center hero-container" id="hero-area">
+    <header
+        class="min-h-screen flex flex-col overflow-hidden parallax-wrapper w-full z-10 pt-32 pb-20 relative items-center justify-center hero-container"
+        id="hero-area">
         <!-- Background Elements -->
-        <div class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-50/50 via-gray-50 to-white pointer-events-none"></div>
+        <div
+            class="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-50/50 via-gray-50 to-white pointer-events-none">
+        </div>
 
         <!-- Text Layer -->
         <div class="relative z-10 text-center mb-[-4%] interactive-3d-element">
-            <h2 class="animate-reveal text-2xl font-medium text-gray-500 tracking-wide opacity-0 mb-2" style="animation-delay: 0.2s; animation-fill-mode: forwards">
+            <h2 class="animate-reveal text-2xl font-medium text-gray-500 tracking-wide opacity-0 mb-2"
+                style="animation-delay: 0.2s; animation-fill-mode: forwards">
                 Tu Próxima
             </h2>
-            <h1 class="text-[clamp(5rem,15vw,10rem)] leading-[0.85] select-none letter-animate lg:bg-clip-text lg:text-transparent font-semibold tracking-tighter" id="hero-title">
+            <h1 class="text-[clamp(5rem,15vw,10rem)] leading-[0.85] select-none letter-animate lg:bg-clip-text lg:text-transparent font-semibold tracking-tighter"
+                id="hero-title">
                 Aventura
             </h1>
-            <p class="text-3xl md:text-4xl text-gray-400 font-serif-italic absolute right-10 bottom-4 animate-reveal opacity-0" style="animation-delay: 1.2s; animation-fill-mode: forwards;">
+            <p class="text-3xl md:text-4xl text-gray-400 font-serif-italic absolute right-10 bottom-4 animate-reveal opacity-0"
+                style="animation-delay: 1.2s; animation-fill-mode: forwards;">
                 Comienza Aquí
             </p>
         </div>
 
         <!-- 3D Plane Image -->
         <div class="relative z-20 w-full max-w-5xl mx-auto -mt-10 md:-mt-20 pointer-events-none perspective-1000">
-            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/bde92228-ebb4-4af7-acaa-01f672a8f6e2_800w.png" alt="Airplane" class="w-full h-auto object-contain animate-float drop-shadow-2xl opacity-90 scale-110 interactive-3d-element">
+            <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/bde92228-ebb4-4af7-acaa-01f672a8f6e2_800w.png"
+                alt="Airplane"
+                class="w-full h-auto object-contain animate-float drop-shadow-2xl opacity-90 scale-110 interactive-3d-element">
         </div>
 
         <!-- Search Component -->
@@ -248,11 +282,14 @@
                 <h3 class="text-2xl md:text-3xl font-medium text-gray-800 mb-6 tracking-tight">
                     Experiencias de viaje seleccionadas para cada tipo de explorador
                 </h3>
-                <div class="inline-flex items-center p-1 bg-gray-200/50 rounded-full backdrop-blur-sm mb-8 btn-3d shadow-sm">
-                    <button class="px-6 py-2 rounded-full bg-black text-white text-sm font-medium shadow-md transition-colors hover:bg-gray-800">
+                <div
+                    class="inline-flex items-center p-1 bg-gray-200/50 rounded-full backdrop-blur-sm mb-8 btn-3d shadow-sm">
+                    <button
+                        class="px-6 py-2 rounded-full bg-black text-white text-sm font-medium shadow-md transition-colors hover:bg-gray-800">
                         Planifica tu viaje
                     </button>
-                    <button class="hover:text-gray-900 transition-colors text-sm font-medium text-gray-600 rounded-full pt-2 pr-6 pb-2 pl-6">
+                    <button
+                        class="hover:text-gray-900 transition-colors text-sm font-medium text-gray-600 rounded-full pt-2 pr-6 pb-2 pl-6">
                         Explorar Destinos
                     </button>
                 </div>
@@ -261,33 +298,42 @@
             <!-- Booking Widget -->
             <div class="glass-dark rounded-3xl p-2 shadow-2xl border border-white/10 hover-card-3d bg-black/80">
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-2 p-2">
-                    <div class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
-                        <label class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Desde</label>
+                    <div
+                        class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
+                        <label
+                            class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Desde</label>
                         <div class="flex items-center gap-2 text-white">
                             <i data-lucide="map-pin" class="w-4 h-4 text-gray-400" stroke-width="1.5"></i>
                             <span class="text-lg font-medium">Nueva York</span>
                         </div>
                     </div>
 
-                    <div class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
-                        <label class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Hacia</label>
+                    <div
+                        class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
+                        <label
+                            class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Hacia</label>
                         <div class="flex items-center gap-2 text-white">
                             <i data-lucide="navigation" class="w-4 h-4 text-gray-400" stroke-width="1.5"></i>
-                            <span class="text-lg font-medium text-gray-400 group-hover:text-gray-300">Buscar destino</span>
+                            <span class="text-lg font-medium text-gray-400 group-hover:text-gray-300">Buscar
+                                destino</span>
                         </div>
                     </div>
 
-                    <div class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
-                        <label class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Fecha</label>
+                    <div
+                        class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer hover:shadow-inner">
+                        <label
+                            class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Fecha</label>
                         <div class="flex items-center gap-2 text-white">
                             <i data-lucide="calendar" class="w-4 h-4 text-gray-400" stroke-width="1.5"></i>
                             <span class="text-lg font-medium">Añadir fechas</span>
                         </div>
                     </div>
 
-                    <div class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer flex justify-between items-center hover:shadow-inner">
+                    <div
+                        class="md:col-span-3 bg-white/10 rounded-2xl px-4 py-3 border border-white/5 hover:bg-white/15 transition-all group cursor-pointer flex justify-between items-center hover:shadow-inner">
                         <div>
-                            <label class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Viajeros</label>
+                            <label
+                                class="block text-xs text-gray-400 mb-1 group-hover:text-white transition-colors font-medium">Viajeros</label>
                             <div class="flex items-center gap-2 text-white">
                                 <i data-lucide="users" class="w-4 h-4 text-gray-400" stroke-width="1.5"></i>
                                 <span class="text-lg font-medium">2 Viajeros</span>
@@ -296,7 +342,8 @@
                     </div>
                 </div>
 
-                <button class="w-full mt-2 bg-white text-black h-14 rounded-2xl font-semibold text-lg hover:bg-gray-100 transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.2)] hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] hover:-translate-y-1">
+                <button
+                    class="w-full mt-2 bg-white text-black h-14 rounded-2xl font-semibold text-lg hover:bg-gray-100 transition-all flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(255,255,255,0.2)] hover:shadow-[0_0_30px_rgba(255,255,255,0.4)] hover:-translate-y-1">
                     <i data-lucide="sparkles" class="w-5 h-5" stroke-width="1.5"></i>
                     Validar Viaje
                 </button>
@@ -305,24 +352,38 @@
     </header>
 
     <!-- Cinematic Carousel Section -->
-    <section class="overflow-hidden flex flex-col z-50 text-white font-sans bg-black w-full h-screen relative items-center" id="cinematic-section">
+    <section
+        class="overflow-hidden flex flex-col z-50 text-white font-sans bg-black w-full h-screen relative items-center"
+        id="cinematic-section">
         <div id="bg-container" class="absolute inset-0 z-0 bg-black">
-            <img src="https://images.unsplash.com/photo-1535139262971-c51845709a48?auto=format&amp;fit=crop&amp;q=80&amp;w=2000" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100" id="bg-image-1" alt="Background">
+            <img src="https://images.unsplash.com/photo-1535139262971-c51845709a48?auto=format&amp;fit=crop&amp;q=80&amp;w=2000"
+                class="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 opacity-100"
+                id="bg-image-1" alt="Background">
             <div class="absolute inset-0 bg-black/40 backdrop-blur-[2px]"></div>
         </div>
 
-        <div class="z-10 flex-1 flex flex-col md:flex-row md:px-12 gap-8 md:gap-16 pt-8 pr-6 pb-24 pl-6 relative items-center w-full">
+        <div
+            class="z-10 flex-1 flex flex-col md:flex-row md:px-12 gap-8 md:gap-16 pt-8 pr-6 pb-24 pl-6 relative items-center w-full">
             <div class="md:w-1/3 flex flex-col justify-center relative h-full w-full">
                 <div class="relative h-48 md:h-64 overflow-hidden flex flex-col justify-center mb-6">
-                    <div id="prev-continent" class="text-3xl md:text-4xl font-semibold text-white/30 uppercase tracking-widest absolute top-0 transform transition-all duration-700 ease-in-out cursor-pointer hover:text-white/50">África</div>
-                    <div id="active-continent" class="text-7xl md:text-9xl font-semibold text-white uppercase tracking-tighter absolute top-1/2 transform -translate-y-1/2 transition-all duration-700 ease-in-out z-10 drop-shadow-2xl">Asia</div>
-                    <div id="next-continent" class="text-3xl md:text-4xl font-semibold text-white/30 uppercase tracking-widest absolute bottom-0 transform transition-all duration-700 ease-in-out cursor-pointer hover:text-white/50">Australia</div>
+                    <div id="prev-continent"
+                        class="text-3xl md:text-4xl font-semibold text-white/30 uppercase tracking-widest absolute top-0 transform transition-all duration-700 ease-in-out cursor-pointer hover:text-white/50">
+                        África</div>
+                    <div id="active-continent"
+                        class="text-7xl md:text-9xl font-semibold text-white uppercase tracking-tighter absolute top-1/2 transform -translate-y-1/2 transition-all duration-700 ease-in-out z-10 drop-shadow-2xl">
+                        Asia</div>
+                    <div id="next-continent"
+                        class="text-3xl md:text-4xl font-semibold text-white/30 uppercase tracking-widest absolute bottom-0 transform transition-all duration-700 ease-in-out cursor-pointer hover:text-white/50">
+                        Australia</div>
                 </div>
                 <div class="transform transition-all duration-700 delay-100">
-                    <p id="continent-desc" class="text-white/80 text-base md:text-lg leading-relaxed max-w-sm mb-8 transition-opacity duration-500 font-medium">
-                        Descubre tradiciones antiguas, paisajes exuberantes y megaciudades vibrantes en un continente de contrastes infinitos.
+                    <p id="continent-desc"
+                        class="text-white/80 text-base md:text-lg leading-relaxed max-w-sm mb-8 transition-opacity duration-500 font-medium">
+                        Descubre tradiciones antiguas, paisajes exuberantes y megaciudades vibrantes en un continente de
+                        contrastes infinitos.
                     </p>
-                    <button id="explore-btn" class="bg-green-600 hover:bg-green-500 text-white rounded-full px-8 py-4 font-semibold text-lg flex items-center gap-3 transition-all duration-300 btn-3d shadow-lg hover:shadow-green-600/30">
+                    <button id="explore-btn"
+                        class="bg-green-600 hover:bg-green-500 text-white rounded-full px-8 py-4 font-semibold text-lg flex items-center gap-3 transition-all duration-300 btn-3d shadow-lg hover:shadow-green-600/30">
                         Explorar
                         <i data-lucide="arrow-right" class="w-5 h-5" stroke-width="2"></i>
                     </button>
@@ -336,12 +397,15 @@
             </div>
         </div>
 
-        <div class="absolute bottom-6 left-6 right-6 md:bottom-12 md:left-12 md:right-12 z-20 flex justify-between items-center md:pl-[33%]">
+        <div
+            class="absolute bottom-6 left-6 right-6 md:bottom-12 md:left-12 md:right-12 z-20 flex justify-between items-center md:pl-[33%]">
             <div class="flex gap-4">
-                <button id="btn-prev" class="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md btn-3d">
+                <button id="btn-prev"
+                    class="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md btn-3d">
                     <i data-lucide="arrow-left" class="w-5 h-5" stroke-width="1.5"></i>
                 </button>
-                <button id="btn-next" class="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md btn-3d">
+                <button id="btn-next"
+                    class="w-12 h-12 rounded-full border border-white/30 flex items-center justify-center text-white hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md btn-3d">
                     <i data-lucide="arrow-right" class="w-5 h-5" stroke-width="1.5"></i>
                 </button>
             </div>
@@ -357,56 +421,81 @@
     <section id="destinations-grid" class="py-24 px-4 md:px-8 bg-white relative z-10">
         <div class="max-w-7xl mx-auto">
             <div class="text-center mb-16">
-                <h2 class="text-5xl md:text-6xl font-semibold tracking-tight text-gray-900 mb-6 letter-animate title-trigger">¿A dónde te llevará tu próxima aventura?</h2>
+                <h2
+                    class="text-5xl md:text-6xl font-semibold tracking-tight text-gray-900 mb-6 letter-animate title-trigger">
+                    ¿A dónde te llevará tu próxima aventura?</h2>
                 <p class="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
-                    Desde costas bañadas por el sol hasta capitales culturales vibrantes, hemos seleccionado algunos de los lugares más inolvidables del mundo.
+                    Desde costas bañadas por el sol hasta capitales culturales vibrantes, hemos seleccionado algunos de
+                    los lugares más inolvidables del mundo.
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-auto perspective-1000">
                 <!-- Card 1 -->
-                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900" onclick="openDestinationDetails('Bali')">
-                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;q=80&amp;w=1000" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" alt="Bali">
+                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900"
+                    onclick="openDestinationDetails('Bali')">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;q=80&amp;w=1000"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                        alt="Bali">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                         <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Bali, Indonesia</h3>
-                        <p class="text-lg text-gray-300 font-serif-italic mb-4">Donde el paraíso se encuentra con la cultura</p>
-                        <p class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
-                            Despierta con la brisa del mar, explora exuberantes terrazas de arroz y termina tus días con puestas de sol y cenas frente al mar.
+                        <p class="text-lg text-gray-300 font-serif-italic mb-4">Donde el paraíso se encuentra con la
+                            cultura</p>
+                        <p
+                            class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Despierta con la brisa del mar, explora exuberantes terrazas de arroz y termina tus días con
+                            puestas de sol y cenas frente al mar.
                         </p>
-                        <button class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
+                        <button
+                            class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
                             Ver Paquetes
                         </button>
                     </div>
                 </div>
 
                 <!-- Card 2 -->
-                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900" onclick="openDestinationDetails('Swiss Alps')">
-                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;q=80&amp;w=1000" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" alt="Swiss Alps">
+                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900"
+                    onclick="openDestinationDetails('Swiss Alps')">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;q=80&amp;w=1000"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                        alt="Swiss Alps">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                         <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Alpes Suizos, Suiza</h3>
                         <p class="text-lg text-gray-300 font-serif-italic mb-4">Para los buscadores de emociones</p>
-                        <p class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
-                            Desde las pistas hasta paseos panorámicos por pueblos alpinos, los Alpes Suizos ofrecen vistas y acogedoras vibraciones de montaña.
+                        <p
+                            class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Desde las pistas hasta paseos panorámicos por pueblos alpinos, los Alpes Suizos ofrecen
+                            vistas y acogedoras vibraciones de montaña.
                         </p>
-                        <button class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
+                        <button
+                            class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
                             Descubrir Más
                         </button>
                     </div>
                 </div>
 
                 <!-- Card 3 -->
-                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900" onclick="openDestinationDetails('Marrakech')">
-                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" alt="Marrakech">
+                <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900"
+                    onclick="openDestinationDetails('Marrakech')">
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                        alt="Marrakech">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                         <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Marrakech, Marruecos</h3>
                         <p class="text-lg text-gray-300 font-serif-italic mb-4">Piérdete en el color</p>
-                        <p class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
-                            Pasea por zocos vibrantes, bebe té de menta en riads y experimenta el desierto justo más allá de las murallas de la ciudad.
+                        <p
+                            class="text-sm text-gray-400 line-clamp-2 mb-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                            Pasea por zocos vibrantes, bebe té de menta en riads y experimenta el desierto justo más
+                            allá de las murallas de la ciudad.
                         </p>
-                        <button class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
+                        <button
+                            class="w-full py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d">
                             Explorar Ahora
                         </button>
                     </div>
@@ -416,16 +505,22 @@
             <!-- Row 2 -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 h-auto perspective-1000">
                 <!-- Card 4 -->
-                <div class="group relative h-[400px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900">
-                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" alt="Australia">
+                <div
+                    class="group relative h-[400px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900">
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                        alt="Australia">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
                         <div class="flex justify-between items-end">
                             <div>
-                                <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Gran Barrera de Coral</h3>
+                                <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Gran Barrera de Coral
+                                </h3>
                                 <p class="text-lg text-gray-300 font-serif-italic">Sumérgete en el jardín de coral</p>
                             </div>
-                            <button class="px-6 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d whitespace-nowrap">
+                            <button
+                                class="px-6 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d whitespace-nowrap">
                                 Ver Detalles
                             </button>
                         </div>
@@ -433,16 +528,22 @@
                 </div>
 
                 <!-- Card 5 -->
-                <div class="group relative h-[400px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900">
-                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&amp;fit=crop&amp;q=80&amp;w=1000" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100" alt="Safari">
+                <div
+                    class="group relative h-[400px] rounded-3xl overflow-hidden cursor-pointer shadow-md hover-card-3d bg-gray-900">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&amp;fit=crop&amp;q=80&amp;w=1000"
+                        class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100"
+                        alt="Safari">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
                         <div class="flex justify-between items-end">
                             <div>
-                                <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Maasai Mara, Kenia</h3>
+                                <h3 class="text-3xl font-semibold text-white mb-2 tracking-tight">Maasai Mara, Kenia
+                                </h3>
                                 <p class="text-lg text-gray-300 font-serif-italic">Donde corren los salvajes</p>
                             </div>
-                            <button class="px-6 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d whitespace-nowrap">
+                            <button
+                                class="px-6 py-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 text-white font-medium hover:bg-white hover:text-black transition-all duration-300 btn-3d whitespace-nowrap">
                                 Iniciar Expedición
                             </button>
                         </div>
@@ -451,7 +552,8 @@
             </div>
 
             <div class="mt-16 text-center">
-                <button onclick="toggleAllPackages()" class="px-8 py-3.5 rounded-full border border-gray-200 text-gray-600 font-medium hover:border-gray-300 hover:text-gray-900 transition-all duration-300 btn-3d bg-white shadow-sm">
+                <button onclick="toggleAllPackages()"
+                    class="px-8 py-3.5 rounded-full border border-gray-200 text-gray-600 font-medium hover:border-gray-300 hover:text-gray-900 transition-all duration-300 btn-3d bg-white shadow-sm">
                     Mostrar Todos los Paquetes
                 </button>
             </div>
@@ -471,7 +573,8 @@
     <section class="py-24 bg-gray-50 border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-4 md:px-8 flex flex-col md:flex-row gap-16 items-start">
             <div class="md:w-1/2 sticky top-28">
-                <span class="inline-block px-4 py-1.5 rounded-full bg-black text-white text-xs font-semibold uppercase tracking-widest mb-6 shadow-sm">
+                <span
+                    class="inline-block px-4 py-1.5 rounded-full bg-black text-white text-xs font-semibold uppercase tracking-widest mb-6 shadow-sm">
                     Vive Mejor
                 </span>
                 <h2 class="text-4xl md:text-5xl font-semibold tracking-tight text-gray-900 mb-6 leading-tight">
@@ -480,15 +583,18 @@
                     <span class="text-gray-400">sino el mejor de tu vida?</span>
                 </h2>
                 <p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-8">
-                    Hacemos que suceda con itinerarios seleccionados, precios transparentes y soporte de viaje las 24 horas.
+                    Hacemos que suceda con itinerarios seleccionados, precios transparentes y soporte de viaje las 24
+                    horas.
                 </p>
 
                 <div class="grid grid-cols-2 gap-4 perspective-1000">
                     <div class="h-56 rounded-3xl bg-gray-200 overflow-hidden relative hover-card-3d shadow-md">
-                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;q=80&amp;w=600"
+                            class="w-full h-full object-cover">
                     </div>
                     <div class="h-56 rounded-3xl bg-gray-200 overflow-hidden mt-8 relative hover-card-3d shadow-md">
-                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;q=80&amp;w=600" class="w-full h-full object-cover">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&amp;fit=crop&amp;q=80&amp;w=600"
+                            class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
@@ -500,31 +606,47 @@
 
                 <div class="space-y-12">
                     <div class="flex gap-6 group cursor-default">
-                        <div class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">1</div>
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">
+                            1</div>
                         <div>
                             <h4 class="text-xl font-semibold text-gray-900 mb-2">Planificadores Expertos</h4>
-                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Nuestros especialistas en viajes no solo reservan vuelos — diseñan jornadas pensadas según tu estilo, ritmo y metas. Tú lo sueñas, nosotros lo trazamos.</p>
+                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Nuestros especialistas en
+                                viajes no solo reservan vuelos — diseñan jornadas pensadas según tu estilo, ritmo y
+                                metas. Tú lo sueñas, nosotros lo trazamos.</p>
                         </div>
                     </div>
                     <div class="flex gap-6 group cursor-default">
-                        <div class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">2</div>
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">
+                            2</div>
                         <div>
                             <h4 class="text-xl font-semibold text-gray-900 mb-2">Itinerarios Curados</h4>
-                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Cada destino, hotel y experiencia se selecciona con un propósito — mezclando vistas icónicas con tesoros ocultos para un viaje verdaderamente inmersivo.</p>
+                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Cada destino, hotel y
+                                experiencia se selecciona con un propósito — mezclando vistas icónicas con tesoros
+                                ocultos para un viaje verdaderamente inmersivo.</p>
                         </div>
                     </div>
                     <div class="flex gap-6 group cursor-default">
-                        <div class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">3</div>
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">
+                            3</div>
                         <div>
                             <h4 class="text-xl font-semibold text-gray-900 mb-2">Precios Transparentes</h4>
-                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Ves lo que pagas, y eso es todo. Creemos que los viajes épicos deben venir con claridad, no con letras pequeñas.</p>
+                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">Ves lo que pagas, y eso es
+                                todo. Creemos que los viajes épicos deben venir con claridad, no con letras pequeñas.
+                            </p>
                         </div>
                     </div>
                     <div class="flex gap-6 group cursor-default">
-                        <div class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">4</div>
+                        <div
+                            class="flex-shrink-0 w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center text-gray-400 font-mono text-lg group-hover:bg-black group-hover:text-white group-hover:border-black transition-all duration-300">
+                            4</div>
                         <div>
                             <h4 class="text-xl font-semibold text-gray-900 mb-2">Soporte Global 24/7</h4>
-                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">No importa la zona horaria o el terreno, nuestro equipo de soporte está disponible las 24 horas — listo para ayudarte con cualquier cosa, desde maletas perdidas hasta cambios de último minuto.</p>
+                            <p class="text-[15px] md:text-base text-gray-500 leading-relaxed">No importa la zona horaria
+                                o el terreno, nuestro equipo de soporte está disponible las 24 horas — listo para
+                                ayudarte con cualquier cosa, desde maletas perdidas hasta cambios de último minuto.</p>
                         </div>
                     </div>
                 </div>
@@ -541,26 +663,37 @@
                     <span class="text-gray-900 font-semibold">y con nosotros, no lo es.</span>
                 </h2>
                 <p class="text-lg md:text-xl text-gray-500 max-w-3xl leading-relaxed">
-                    Desde la salida hasta el regreso, hemos hecho que el camino hacia tu viaje sea tan personal y emocionante como el viaje mismo. Así es como:
+                    Desde la salida hasta el regreso, hemos hecho que el camino hacia tu viaje sea tan personal y
+                    emocionante como el viaje mismo. Así es como:
                 </p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch perspective-1000">
-                
+
                 <!-- Card 1 (Dark - Plan) -->
-                <div class="group relative bg-[#111111] rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-2xl shadow-black/10 btn-3d">
-                    <div class="bg-white rounded-[2rem] h-64 mb-8 flex items-center justify-center relative overflow-hidden transition-colors duration-500 group-hover:bg-gray-50">
-                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/bde92228-ebb4-4af7-acaa-01f672a8f6e2_800w.png" alt="Plane" class="w-[85%] object-contain drop-shadow-2xl z-10 transform transition-transform duration-700 group-hover:scale-110 group-hover:-rotate-3 group-hover:-translate-y-2">
-                        <div class="bg-gradient-to-b from-transparent to-gray-100/30 absolute top-0 right-0 bottom-0 left-0 space-x-6"></div>
+                <div
+                    class="group relative bg-[#111111] rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-2xl shadow-black/10 btn-3d">
+                    <div
+                        class="bg-white rounded-[2rem] h-64 mb-8 flex items-center justify-center relative overflow-hidden transition-colors duration-500 group-hover:bg-gray-50">
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/bde92228-ebb4-4af7-acaa-01f672a8f6e2_800w.png"
+                            alt="Plane"
+                            class="w-[85%] object-contain drop-shadow-2xl z-10 transform transition-transform duration-700 group-hover:scale-110 group-hover:-rotate-3 group-hover:-translate-y-2">
+                        <div
+                            class="bg-gradient-to-b from-transparent to-gray-100/30 absolute top-0 right-0 bottom-0 left-0 space-x-6">
+                        </div>
                     </div>
                     <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <span class="text-[11px] font-semibold text-gray-500 uppercase tracking-widest mb-3 block">Paso: Detalles del Destino</span>
+                        <span class="text-[11px] font-semibold text-gray-500 uppercase tracking-widest mb-3 block">Paso:
+                            Detalles del Destino</span>
                         <h3 class="text-2xl font-semibold text-white mb-4 tracking-tight">Planifica tu Viaje</h3>
                         <p class="text-gray-400 text-[15px] leading-relaxed mb-8 flex-grow">
-                            Selecciona estilo, fechas, presupuesto y lugares principales. Ya sea que te gusten los días tranquilos en la playa, recorridos de comida callejera o caminatas por la montaña, diseñamos el itinerario perfecto para ti.
+                            Selecciona estilo, fechas, presupuesto y lugares principales. Ya sea que te gusten los días
+                            tranquilos en la playa, recorridos de comida callejera o caminatas por la montaña, diseñamos
+                            el itinerario perfecto para ti.
                         </p>
                         <div class="flex justify-end w-full">
-                            <button class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-black shadow-lg btn-3d">
+                            <button
+                                class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-black shadow-lg btn-3d">
                                 <i data-lucide="arrow-right" class="w-5 h-5" stroke-width="2"></i>
                             </button>
                         </div>
@@ -568,36 +701,50 @@
                 </div>
 
                 <!-- Card 2 (Light - Book) -->
-                 <div class="group relative bg-[#FAFAFA] border border-gray-100 rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-sm hover:shadow-xl hover:border-gray-200 btn-3d">
-                    <div class="h-64 mb-8 flex items-center justify-center relative overflow-hidden rounded-[2rem] bg-gray-100/50">
+                <div
+                    class="group relative bg-[#FAFAFA] border border-gray-100 rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-sm hover:shadow-xl hover:border-gray-200 btn-3d">
+                    <div
+                        class="h-64 mb-8 flex items-center justify-center relative overflow-hidden rounded-[2rem] bg-gray-100/50">
                         <div class="relative w-full h-full flex items-center justify-center">
                             <!-- Simulated 3D Tickets -->
-                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="Tickets Background" class="w-3/5 h-3/5 object-cover rounded-2xl shadow-xl rotate-[-12deg] absolute z-10 border-[6px] border-white transform transition-transform duration-700 group-hover:rotate-[-5deg] group-hover:-translate-y-4 group-hover:scale-105">
-                            <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&amp;fit=crop&amp;q=80&amp;w=400" alt="Passport" class="w-2/5 h-2/5 object-cover rounded-xl shadow-lg rotate-[15deg] translate-x-12 translate-y-8 border-[4px] border-white z-20 transform transition-transform duration-700 group-hover:rotate-[5deg] group-hover:-translate-y-2 group-hover:scale-105">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;q=80&amp;w=400"
+                                alt="Tickets Background"
+                                class="w-3/5 h-3/5 object-cover rounded-2xl shadow-xl rotate-[-12deg] absolute z-10 border-[6px] border-white transform transition-transform duration-700 group-hover:rotate-[-5deg] group-hover:-translate-y-4 group-hover:scale-105">
+                            <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&amp;fit=crop&amp;q=80&amp;w=400"
+                                alt="Passport"
+                                class="w-2/5 h-2/5 object-cover rounded-xl shadow-lg rotate-[15deg] translate-x-12 translate-y-8 border-[4px] border-white z-20 transform transition-transform duration-700 group-hover:rotate-[5deg] group-hover:-translate-y-2 group-hover:scale-105">
                         </div>
                     </div>
                     <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest mb-3 block">Paso: Atajos de Pago</span>
+                        <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest mb-3 block">Paso:
+                            Atajos de Pago</span>
                         <h3 class="text-2xl font-semibold text-gray-900 mb-4 tracking-tight">Reserva con Facilidad</h3>
                         <p class="text-gray-500 text-[15px] leading-relaxed flex-grow">
-                            Nos encargamos de la logística, reservando tus vuelos y hoteles. Tu viaje se siente tan fácil como comprar una entrada de cine. Además, sin cargos ocultos, nunca.
+                            Nos encargamos de la logística, reservando tus vuelos y hoteles. Tu viaje se siente tan
+                            fácil como comprar una entrada de cine. Además, sin cargos ocultos, nunca.
                         </p>
                     </div>
                 </div>
 
                 <!-- Card 3 (Light - Pack) -->
-                <div class="group relative bg-[#FAFAFA] border border-gray-100 rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-sm hover:shadow-xl hover:border-gray-200 btn-3d">
-                    <div class="h-64 mb-8 flex items-center justify-center relative overflow-hidden rounded-[2rem] bg-gray-100/50">
+                <div
+                    class="group relative bg-[#FAFAFA] border border-gray-100 rounded-[2.5rem] p-6 flex flex-col hover-card-3d shadow-sm hover:shadow-xl hover:border-gray-200 btn-3d">
+                    <div
+                        class="h-64 mb-8 flex items-center justify-center relative overflow-hidden rounded-[2rem] bg-gray-100/50">
                         <div class="relative w-full h-full flex items-center justify-center">
                             <!-- Simulated 3D Luggage -->
-                            <img src="https://images.unsplash.com/photo-1565026057447-bc90a3dce3eb?auto=format&amp;fit=crop&amp;q=80&amp;w=500" alt="Luggage" class="w-2/3 h-4/5 object-cover rounded-3xl drop-shadow-2xl transform transition-all duration-700 group-hover:-translate-y-4 group-hover:scale-105 group-hover:rotate-2">
+                            <img src="https://images.unsplash.com/photo-1565026057447-bc90a3dce3eb?auto=format&amp;fit=crop&amp;q=80&amp;w=500"
+                                alt="Luggage"
+                                class="w-2/3 h-4/5 object-cover rounded-3xl drop-shadow-2xl transform transition-all duration-700 group-hover:-translate-y-4 group-hover:scale-105 group-hover:rotate-2">
                         </div>
                     </div>
                     <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest mb-3 block">Paso: Vuelo</span>
+                        <span class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest mb-3 block">Paso:
+                            Vuelo</span>
                         <h3 class="text-2xl font-semibold text-gray-900 mb-4 tracking-tight">Empaca y Ve</h3>
                         <p class="text-gray-500 text-[15px] leading-relaxed flex-grow">
-                            Con tu viaje totalmente planeado y todo listo, lo único que queda es empacar tus maletas, tomar tu pasaporte y emocionarte: tu aventura comienza ahora.
+                            Con tu viaje totalmente planeado y todo listo, lo único que queda es empacar tus maletas,
+                            tomar tu pasaporte y emocionarte: tu aventura comienza ahora.
                         </p>
                     </div>
                 </div>
@@ -609,7 +756,9 @@
     <section id="social-proof" class="py-24 bg-gray-50 border-t border-gray-100 overflow-hidden">
         <div class="max-w-4xl mx-auto px-4 text-center">
             <h2 class="text-4xl md:text-5xl font-semibold text-gray-900 mb-4 tracking-tight">
-                Viajes inolvidables reservad<i data-lucide="star" class="inline w-8 h-8 text-yellow-400 fill-yellow-400 mx-0.5 -mt-1.5" stroke-width="1.5"></i>s con nosotros
+                Viajes inolvidables reservad<i data-lucide="star"
+                    class="inline w-8 h-8 text-yellow-400 fill-yellow-400 mx-0.5 -mt-1.5" stroke-width="1.5"></i>s con
+                nosotros
             </h2>
             <h3 class="text-3xl md:text-4xl font-serif-italic text-gray-400 mb-8">
                 ¡en 2024 y sumando!
@@ -619,31 +768,51 @@
             </p>
 
             <div class="flex justify-center -space-x-4 mb-12 hover-card-3d cursor-pointer inline-flex p-4">
-                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-10" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="">
-                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-20" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="">
-                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-30" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="">
-                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-40" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;q=80&amp;w=200" alt="">
-                <div class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md bg-black text-white flex items-center justify-center text-sm font-semibold relative z-50 transition-transform hover:-translate-y-2">
+                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-10"
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;q=80&amp;w=200"
+                    alt="">
+                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-20"
+                    src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&amp;fit=crop&amp;q=80&amp;w=200"
+                    alt="">
+                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-30"
+                    src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&amp;fit=crop&amp;q=80&amp;w=200"
+                    alt="">
+                <img class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md object-cover transition-transform hover:-translate-y-2 relative z-40"
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;q=80&amp;w=200"
+                    alt="">
+                <div
+                    class="w-16 h-16 rounded-full border-4 border-gray-50 shadow-md bg-black text-white flex items-center justify-center text-sm font-semibold relative z-50 transition-transform hover:-translate-y-2">
                     +2k
                 </div>
             </div>
         </div>
 
-        <div class="flex gap-4 overflow-hidden px-4 opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700 mt-8">
-            <div class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
-                <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&amp;fit=crop&amp;q=80&amp;w=500" class="w-full h-full object-cover">
+        <div
+            class="flex gap-4 overflow-hidden px-4 opacity-50 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700 mt-8">
+            <div
+                class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&amp;fit=crop&amp;q=80&amp;w=500"
+                    class="w-full h-full object-cover">
             </div>
-            <div class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
-                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;q=80&amp;w=500" class="w-full h-full object-cover">
+            <div
+                class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;q=80&amp;w=500"
+                    class="w-full h-full object-cover">
             </div>
-            <div class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
-                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;q=80&amp;w=500" class="w-full h-full object-cover">
+            <div
+                class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;q=80&amp;w=500"
+                    class="w-full h-full object-cover">
             </div>
-            <div class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
-                <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg" class="w-full h-full object-cover">
+            <div
+                class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/c543a9e1-f226-4ced-80b0-feb8445a75b9_1600w.jpg"
+                    class="w-full h-full object-cover">
             </div>
-            <div class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
-                <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&amp;fit=crop&amp;q=80&amp;w=500" class="w-full h-full object-cover">
+            <div
+                class="flex-shrink-0 w-64 h-40 rounded-2xl bg-gray-200 overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&amp;fit=crop&amp;q=80&amp;w=500"
+                    class="w-full h-full object-cover">
             </div>
         </div>
     </section>
@@ -656,7 +825,7 @@
         document.addEventListener("DOMContentLoaded", () => {
             // Hero Title Split Animation
             const heroTitle = document.getElementById("hero-title");
-            if(heroTitle) {
+            if (heroTitle) {
                 const text = heroTitle.innerText;
                 heroTitle.innerHTML = "";
                 text.split("").forEach((char, index) => {
@@ -698,17 +867,17 @@
             const heroArea = document.getElementById('hero-area');
             const interactiveElements = document.querySelectorAll('.interactive-3d-element');
 
-            if(heroArea && interactiveElements.length > 0) {
+            if (heroArea && interactiveElements.length > 0) {
                 heroArea.addEventListener('mousemove', (e) => {
                     // Calculate center
                     const rect = heroArea.getBoundingClientRect();
                     const centerX = rect.left + rect.width / 2;
                     const centerY = rect.top + rect.height / 2;
-                    
+
                     // Mouse distance from center
                     const mouseX = e.clientX - centerX;
                     const mouseY = e.clientY - centerY;
-                    
+
                     // Reduce values to make it subtle
                     const rotateX = (mouseY / (rect.height / 2)) * -5; // Max 5 deg
                     const rotateY = (mouseX / (rect.width / 2)) * 5;
@@ -766,7 +935,7 @@
 
             let currentIndex = 1;
             const section = document.getElementById('cinematic-section');
-            if(section) {
+            if (section) {
                 const bgImg = document.getElementById('bg-image-1');
                 const prevLabel = document.getElementById('prev-continent');
                 const activeLabel = document.getElementById('active-continent');
@@ -775,7 +944,7 @@
                 const exploreBtn = document.getElementById('explore-btn');
                 const cardsContainer = document.getElementById('cards-container');
                 const pageIndicator = document.getElementById('page-indicator');
-                
+
                 function updateUI(index) {
                     const data = continents[index];
                     const prevData = continents[(index - 1 + continents.length) % continents.length];
@@ -894,22 +1063,22 @@
                 });
             }
 
-                // Packages Grid Control
-                window.toggleAllPackages = function() {
-                    const grid = document.getElementById('all-packages-grid');
-                    const packagesContainer = document.getElementById('packages-container');
-                    
-                    if (grid.classList.contains('hidden')) {
-                        // Populate grid
-                        const allDestinations = [
-                            { title: 'Bali, Indonesia', subtitle: 'Donde el paraíso se encuentra con la cultura', img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1000', id: 'Bali' },
-                            { title: 'Alpes Suizos, Suiza', subtitle: 'Para los buscadores de emociones', img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=1000', id: 'Swiss Alps' },
-                            { title: 'Marrakech, Marruecos', subtitle: 'Piérdete en el color', img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg', id: 'Marrakech' },
-                            { title: 'Gran Barrera de Coral', subtitle: 'Sumérgete en el jardín de coral', img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg', id: 'Coral' },
-                            { title: 'Maasai Mara, Kenia', subtitle: 'Donde los salvajes corren libres', img: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1000', id: 'Safari' }
-                        ];
+            // Packages Grid Control
+            window.toggleAllPackages = function () {
+                const grid = document.getElementById('all-packages-grid');
+                const packagesContainer = document.getElementById('packages-container');
 
-                        packagesContainer.innerHTML = allDestinations.map(d => `
+                if (grid.classList.contains('hidden')) {
+                    // Populate grid
+                    const allDestinations = [
+                        { title: 'Bali, Indonesia', subtitle: 'Donde el paraíso se encuentra con la cultura', img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1000', id: 'Bali' },
+                        { title: 'Alpes Suizos, Suiza', subtitle: 'Para los buscadores de emociones', img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=1000', id: 'Swiss Alps' },
+                        { title: 'Marrakech, Marruecos', subtitle: 'Piérdete en el color', img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg', id: 'Marrakech' },
+                        { title: 'Gran Barrera de Coral', subtitle: 'Sumérgete en el jardín de coral', img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg', id: 'Coral' },
+                        { title: 'Maasai Mara, Kenia', subtitle: 'Donde los salvajes corren libres', img: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1000', id: 'Safari' }
+                    ];
+
+                    packagesContainer.innerHTML = allDestinations.map(d => `
                             <div class="group relative h-[500px] rounded-3xl overflow-hidden cursor-pointer shadow-2xl hover-card-3d bg-gray-900 border border-white/5" onclick="openDestinationDetails('${d.id}')">
                                 <img src="${d.img}" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110 opacity-80 group-hover:opacity-100">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/20 to-transparent"></div>
@@ -923,104 +1092,104 @@
                             </div>
                         `).join('');
 
-                        grid.classList.remove('hidden');
-                        grid.scrollIntoView({ behavior: 'smooth' });
-                        if (window.lucide) lucide.createIcons();
-                    } else {
-                        grid.classList.add('hidden');
-                        document.querySelector('#destinations-grid').scrollIntoView({ behavior: 'smooth' });
+                    grid.classList.remove('hidden');
+                    grid.scrollIntoView({ behavior: 'smooth' });
+                    if (window.lucide) lucide.createIcons();
+                } else {
+                    grid.classList.add('hidden');
+                    document.querySelector('#destinations-grid').scrollIntoView({ behavior: 'smooth' });
+                }
+            };
+
+            // Destination Details Control
+            window.openDestinationDetails = function (city) {
+                const data = {
+                    'Bali': {
+                        title: 'Bali',
+                        subtitle: 'Bali, Indonesia',
+                        region: 'ASIA PACÍFICO',
+                        duration: '10 Días / 9 Noches',
+                        price: '$1,850',
+                        img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1000',
+                        whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20Bali',
+                        itinerary: [
+                            { day: '01', title: 'Llegada a Ubud', desc: 'Traslado al hotel y cena de bienvenida.' },
+                            { day: '02-04', title: 'Templos y Terrazas', desc: 'Exploración de templos antiguos y arrozales.' },
+                            { day: '05-10', title: 'Relajación en Seminyak', desc: 'Días de playa y atardeceres inolvidables.' }
+                        ]
+                    },
+                    'Swiss Alps': {
+                        title: 'Alpes Suizos',
+                        subtitle: 'Alpes Suizos, Suiza',
+                        region: 'EUROPA',
+                        duration: '7 Días / 6 Noches',
+                        price: '$2,499',
+                        img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=1000',
+                        whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20los%20Alpes%20Suizos',
+                        itinerary: [
+                            { day: '01', title: 'Llegada a Zermatt', desc: 'Vistas al Matterhorn y paseo por el pueblo.' },
+                            { day: '02-04', title: 'Aventura en la Nieve', desc: 'Esquí, snowboard y paracaidismo tándem.' },
+                            { day: '05-07', title: 'Tren Glaciar Express', desc: 'Viaje panorámico a través de las montañas.' }
+                        ]
+                    },
+                    'Marrakech': {
+                        title: 'Marrakech',
+                        subtitle: 'Marrakech, Marruecos',
+                        region: 'ÁFRICA',
+                        duration: '8 Días / 7 Noches',
+                        price: '$1,590',
+                        img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg',
+                        whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20Marrakech',
+                        itinerary: [
+                            { day: '01', title: 'Llegada y Zoco', desc: 'Traslado al Riad y exploración inicial de la Medina.' },
+                            { day: '02-04', title: 'Palacios y Jardines', desc: 'Visita al Jardín Majorelle y el Palacio de la Bahía.' },
+                            { day: '05-08', title: 'Aventura en el Atlas', desc: 'Excursión de un día a las montañas del Atlas y el desierto.' }
+                        ]
+                    },
+                    'Coral': {
+                        title: 'Arrecife',
+                        subtitle: 'Gran Barrera de Coral, Australia',
+                        region: 'OCEANÍA',
+                        duration: '6 Días / 5 Noches',
+                        price: '$2,100',
+                        img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg',
+                        whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20al%20Arrecife',
+                        itinerary: [
+                            { day: '01', title: 'Llegada a Cairns', desc: 'Traslado al resort y sesión informativa del viaje.' },
+                            { day: '02-04', title: 'Buceo y Snorkel', desc: 'Exploración de los arrecifes más impresionantes del mundo.' },
+                            { day: '05-06', title: 'Isla Fitzroy', desc: 'Relájate en playas de arena blanca y aguas turquesas.' }
+                        ]
+                    },
+                    'Safari': {
+                        title: 'Safari',
+                        subtitle: 'Maasai Mara, Kenia',
+                        region: 'ÁFRICA',
+                        duration: '7 Días / 6 Noches',
+                        price: '$3,200',
+                        img: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1000',
+                        whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20de%20Safari',
+                        itinerary: [
+                            { day: '01', title: 'Llegada a Nairobi', desc: 'Traslado al campamento de safari y cena de bienvenida.' },
+                            { day: '02-04', title: 'Exploración del Maasai Mara', desc: 'Safaris al amanecer y al atardecer, avistamiento de la Gran Migración.' },
+                            { day: '05-07', title: 'Cultura Maasai y Despedida', desc: 'Visita a una aldea Maasai y vuelo de regreso.' }
+                        ]
                     }
                 };
 
-                // Destination Details Control
-                window.openDestinationDetails = function(city) {
-                    const data = {
-                        'Bali': {
-                            title: 'Bali',
-                            subtitle: 'Bali, Indonesia',
-                            region: 'ASIA PACÍFICO',
-                            duration: '10 Días / 9 Noches',
-                            price: '$1,850',
-                            img: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1000',
-                            whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20Bali',
-                            itinerary: [
-                                { day: '01', title: 'Llegada a Ubud', desc: 'Traslado al hotel y cena de bienvenida.' },
-                                { day: '02-04', title: 'Templos y Terrazas', desc: 'Exploración de templos antiguos y arrozales.' },
-                                { day: '05-10', title: 'Relajación en Seminyak', desc: 'Días de playa y atardeceres inolvidables.' }
-                            ]
-                        },
-                        'Swiss Alps': {
-                            title: 'Alpes Suizos',
-                            subtitle: 'Alpes Suizos, Suiza',
-                            region: 'EUROPA',
-                            duration: '7 Días / 6 Noches',
-                            price: '$2,499',
-                            img: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=1000',
-                            whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20los%20Alpes%20Suizos',
-                            itinerary: [
-                                { day: '01', title: 'Llegada a Zermatt', desc: 'Vistas al Matterhorn y paseo por el pueblo.' },
-                                { day: '02-04', title: 'Aventura en la Nieve', desc: 'Esquí, snowboard y paracaidismo tándem.' },
-                                { day: '05-07', title: 'Tren Glaciar Express', desc: 'Viaje panorámico a través de las montañas.' }
-                            ]
-                        },
-                        'Marrakech': {
-                            title: 'Marrakech',
-                            subtitle: 'Marrakech, Marruecos',
-                            region: 'ÁFRICA',
-                            duration: '8 Días / 7 Noches',
-                            price: '$1,590',
-                            img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg',
-                            whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20a%20Marrakech',
-                            itinerary: [
-                                { day: '01', title: 'Llegada y Zoco', desc: 'Traslado al Riad y exploración inicial de la Medina.' },
-                                { day: '02-04', title: 'Palacios y Jardines', desc: 'Visita al Jardín Majorelle y el Palacio de la Bahía.' },
-                                { day: '05-08', title: 'Aventura en el Atlas', desc: 'Excursión de un día a las montañas del Atlas y el desierto.' }
-                            ]
-                        },
-                        'Coral': {
-                            title: 'Arrecife',
-                            subtitle: 'Gran Barrera de Coral, Australia',
-                            region: 'OCEANÍA',
-                            duration: '6 Días / 5 Noches',
-                            price: '$2,100',
-                            img: 'https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg',
-                            whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20al%20Arrecife',
-                            itinerary: [
-                                { day: '01', title: 'Llegada a Cairns', desc: 'Traslado al resort y sesión informativa del viaje.' },
-                                { day: '02-04', title: 'Buceo y Snorkel', desc: 'Exploración de los arrecifes más impresionantes del mundo.' },
-                                { day: '05-06', title: 'Isla Fitzroy', desc: 'Relájate en playas de arena blanca y aguas turquesas.' }
-                            ]
-                        },
-                        'Safari': {
-                            title: 'Safari',
-                            subtitle: 'Maasai Mara, Kenia',
-                            region: 'ÁFRICA',
-                            duration: '7 Días / 6 Noches',
-                            price: '$3,200',
-                            img: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1000',
-                            whatsapp: 'https://wa.me/1234567890?text=Hola,%20me%20interesa%20el%20viaje%20de%20Safari',
-                            itinerary: [
-                                { day: '01', title: 'Llegada a Nairobi', desc: 'Traslado al campamento de safari y cena de bienvenida.' },
-                                { day: '02-04', title: 'Exploración del Maasai Mara', desc: 'Safaris al amanecer y al atardecer, avistamiento de la Gran Migración.' },
-                                { day: '05-07', title: 'Cultura Maasai y Despedida', desc: 'Visita a una aldea Maasai y vuelo de regreso.' }
-                            ]
-                        }
-                    };
+                const dest = data[city];
+                if (!dest) return;
 
-                    const dest = data[city];
-                    if(!dest) return;
+                // Removed old IDs and kept only the _new ones
+                document.getElementById('detail-title-large').innerText = dest.title;
+                document.getElementById('detail-subtitle-large').innerText = dest.subtitle;
+                document.getElementById('detail-region-new').innerText = dest.region;
+                document.getElementById('detail-duration-new').innerText = dest.duration;
+                document.getElementById('detail-price-new').innerText = dest.price;
+                document.getElementById('detail-bg-img').src = dest.img;
+                document.getElementById('detail-whatsapp-new').href = dest.whatsapp;
 
-                    // Removed old IDs and kept only the _new ones
-                    document.getElementById('detail-title-large').innerText = dest.title;
-                    document.getElementById('detail-subtitle-large').innerText = dest.subtitle;
-                    document.getElementById('detail-region-new').innerText = dest.region;
-                    document.getElementById('detail-duration-new').innerText = dest.duration;
-                    document.getElementById('detail-price-new').innerText = dest.price;
-                    document.getElementById('detail-bg-img').src = dest.img;
-                    document.getElementById('detail-whatsapp-new').href = dest.whatsapp;
-
-                    const itineraryContainer = document.getElementById('detail-itinerary-new');
-                    itineraryContainer.innerHTML = dest.itinerary.map(item => `
+                const itineraryContainer = document.getElementById('detail-itinerary-new');
+                itineraryContainer.innerHTML = dest.itinerary.map(item => `
                         <div class="bg-white/5 backdrop-blur-md p-6 rounded-2xl border border-white/5 hover:bg-white/10 transition-colors">
                             <span class="text-sm font-bold text-white/40 uppercase tracking-widest mb-2 block">Día ${item.day}</span>
                             <h4 class="text-xl font-semibold text-white mb-2">${item.title}</h4>
@@ -1028,53 +1197,54 @@
                         </div>
                     `).join('');
 
-                    const overlay = document.getElementById('destination-overlay');
-                    overlay.style.display = 'block';
-                    setTimeout(() => overlay.classList.add('active'), 10);
-                    document.body.style.overflow = 'hidden';
+                const overlay = document.getElementById('destination-overlay');
+                overlay.style.display = 'block';
+                setTimeout(() => overlay.classList.add('active'), 10);
+                document.body.style.overflow = 'hidden';
 
-                    if (window.lucide) lucide.createIcons();
-                };
+                if (window.lucide) lucide.createIcons();
+            };
 
-                window.closeDestinationDetails = function() {
-                    const overlay = document.getElementById('destination-overlay');
-                    overlay.classList.remove('active');
-                    setTimeout(() => {
-                        overlay.style.display = 'none';
-                        document.body.style.overflow = 'auto';
-                    }, 500);
-                };
+            window.closeDestinationDetails = function () {
+                const overlay = document.getElementById('destination-overlay');
+                overlay.classList.remove('active');
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }, 500);
+            };
 
-                // Add 3D effect to more elements with delegation
-                const apply3DTilt = (el, e) => {
-                    const rect = el.getBoundingClientRect();
-                    const x = e.clientX - rect.left;
-                    const y = e.clientY - rect.top;
-                    const xc = rect.width / 2;
-                    const yc = rect.height / 2;
-                    const dx = x - xc;
-                    const dy = y - yc;
-                    el.style.transform = `perspective(500px) rotateX(${dy/-10}deg) rotateY(${dx/10}deg) scale(1.05)`;
-                };
+            // Add 3D effect to more elements with delegation
+            const apply3DTilt = (el, e) => {
+                const rect = el.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const xc = rect.width / 2;
+                const yc = rect.height / 2;
+                const dx = x - xc;
+                const dy = y - yc;
+                el.style.transform = `perspective(500px) rotateX(${dy / -10}deg) rotateY(${dx / 10}deg) scale(1.05)`;
+            };
 
-                const reset3DTilt = (el) => {
-                    el.style.transform = `perspective(500px) rotateX(0deg) rotateY(0deg) scale(1)`;
-                };
+            const reset3DTilt = (el) => {
+                el.style.transform = `perspective(500px) rotateX(0deg) rotateY(0deg) scale(1)`;
+            };
 
-                document.addEventListener('mousemove', (e) => {
-                    const el = e.target.closest('.btn-3d, #active-continent, .hover-card-3d');
-                    if (el) {
-                        apply3DTilt(el, e);
-                    }
-                });
-
-                document.addEventListener('mouseout', (e) => {
-                    const el = e.target.closest('.btn-3d, #active-continent, .hover-card-3d');
-                    if (el && (!e.relatedTarget || !el.contains(e.relatedTarget))) {
-                        reset3DTilt(el);
-                    }
-                });
+            document.addEventListener('mousemove', (e) => {
+                const el = e.target.closest('.btn-3d, #active-continent, .hover-card-3d');
+                if (el) {
+                    apply3DTilt(el, e);
+                }
             });
+
+            document.addEventListener('mouseout', (e) => {
+                const el = e.target.closest('.btn-3d, #active-continent, .hover-card-3d');
+                if (el && (!e.relatedTarget || !el.contains(e.relatedTarget))) {
+                    reset3DTilt(el);
+                }
+            });
+        });
     </script>
 </body>
+
 </html>

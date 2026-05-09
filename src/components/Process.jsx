@@ -173,7 +173,7 @@ const Process = () => {
                             <Editable
                                 as="h3"
                                 contentKey="process_card3_title"
-                                defaultText="Empaca y vete"
+                                defaultText="Empaca y vamos"
                                 className="text-2xl font-semibold text-gray-900 mb-4 tracking-tight block"
                             />
                             <Editable

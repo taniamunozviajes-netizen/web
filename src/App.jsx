@@ -1,6 +1,6 @@
 import React from 'react';
 import Navbar from './components/Navbar';
-import ScrollVideoHero from './components/ScrollVideoHero';
+import Hero from './components/Hero';
 import ContinentsScroll from './components/ContinentsScroll';
 import InteractiveLanding from './components/InteractiveLanding';
 import Destinations from './components/Destinations';
@@ -26,7 +26,7 @@ function App() {
         <div className="text-gray-900 antialiased selection:bg-gray-200 selection:text-black">
           <EditorToolbar />
           <Navbar />
-          <ScrollVideoHero />
+          <Hero />
           <ContinentsScroll />
           <InteractiveLanding />
           <Destinations />

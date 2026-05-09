@@ -18,7 +18,7 @@ app.use(session({
     secret: 'mi_secreto_super_seguro',
     resave: false,
     saveUninitialized: false,
-    cookie: { 
+    cookie: {
         secure: false, // false for local HTTP dev
         maxAge: 1000 * 60 * 60 * 24 // 1 day
     }
@@ -37,8 +37,8 @@ if (!fs.existsSync(dataDir)) {
 }
 if (!fs.existsSync(dataFile)) {
     fs.writeFileSync(dataFile, JSON.stringify({
-        "hero_title": "Trovana - Your Next Adventure",
-        "hero_desc": "Discover the most beautiful places in the world with Trovana. We curate the best experiences for your perfect getaway."
+        "hero_title": "Travel One - Your Next Adventure",
+        "hero_desc": "Discover the most beautiful places in the world with Travel One. We curate the best experiences for your perfect getaway."
     }, null, 2));
 }
 
@@ -114,7 +114,7 @@ app.post('/api/save', requireAuth, (req, res) => {
         if (!readErr && data) {
             try {
                 existing = JSON.parse(data);
-            } catch (_) {}
+            } catch (_) { }
         }
         const merged = merge(existing, incoming);
 
